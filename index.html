@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- css style -->
+    <link rel="stylesheet" href="css/index.css">
+    <title>Document</title>
+</head>
+<body>
+    
+<!-- start date part -->
+<h2>My First JavaScript</h2>
+<button onclick="document.getElementById('trace') .innerHTML= Date()"> click</button>
+<h4 id="trace"></h4>
+<!-- End date part -->
+
+<!-- start pic-part -->
+<button onclick="document.getElementById('off').src='imgs/pic_bulbon.gif'">Turn on</button>
+<img src="imgs/pic_bulboff.gif" id="off" alt="">
+
+<button onclick="document.getElementById('off').src='imgs/pic_bulboff.gif'">Turn off</button>
+
+<!-- End pic-part -->
+ 
+<!--  js link -->
+<script src="js/main.js"></script>
+</body>
+</html>
